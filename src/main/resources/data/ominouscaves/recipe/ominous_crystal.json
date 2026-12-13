@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["PPP", "PPP", "PPP"],
+  "key": {
+    "P": { "item": "ominouscaves:ominous_crystal_precursor" }
+  },
+  "result": {
+    "id": "ominouscaves:ominous_crystal",
+    "count": 1
+  }
+}

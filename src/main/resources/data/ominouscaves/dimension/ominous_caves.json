@@ -1,0 +1,11 @@
+{
+  "type": "ominouscaves:ominous_caves",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "ominouscaves:ominous_caves",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "ominouscaves:ominous_caves"
+    }
+  }
+}

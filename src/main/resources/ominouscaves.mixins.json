@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.ominouscaves.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "PlayerFlightMixin",
+    "LivingEntityFlightMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

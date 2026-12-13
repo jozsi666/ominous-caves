@@ -1,0 +1,8 @@
+{
+  "item.ominouscaves.ominous_crystal_precursor": "Ominous Crystal Precursor",
+  "item.ominouscaves.ominous_crystal": "Ominous Crystal",
+  "block.ominouscaves.ominous_portal": "Ominous Portal",
+  "hud.ominouscaves.depth": "§7True Depth: §f%s blocks",
+  "advancement.ominouscaves.radioactive_miracle.title": "Radioactive Miracle (but let there be no more Chernobyl)",
+  "advancement.ominouscaves.radioactive_miracle.desc": "Compress diamond into an unknown radioactive isotope – handle with care!"
+}

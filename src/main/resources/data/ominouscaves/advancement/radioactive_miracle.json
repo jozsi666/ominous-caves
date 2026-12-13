@@ -1,0 +1,30 @@
+{
+  "parent": "minecraft:story/mine_diamond",
+  "display": {
+    "icon": {
+      "id": "ominouscaves:ominous_crystal"
+    },
+    "title": {
+      "translate": "advancement.ominouscaves.radioactive_miracle.title"
+    },
+    "description": {
+      "translate": "advancement.ominouscaves.radioactive_miracle.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_crystal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ominouscaves:ominous_crystal"
+          }
+        ]
+      }
+    }
+  }
+}
